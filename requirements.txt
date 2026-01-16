@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-groq
+pydantic
+sentence-transformers
+faiss-cpu
+PyMuPDF
+python-dotenv
+motor
+certifi
+pymongo
